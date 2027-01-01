@@ -11,5 +11,5 @@ jobs:
     bye-bye:
         runs-on: ubuntu-latest
         steps:
-            - name:bye
+            - name: bye
               run: echo "bye-bye"
