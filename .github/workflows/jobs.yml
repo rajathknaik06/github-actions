@@ -4,6 +4,7 @@ on:
     workflows: ["first workflow"]
     types:
       - completed
+      
 jobs:
   validate-html:
     runs-on: ubuntu-latest
